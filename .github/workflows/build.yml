@@ -1,4 +1,4 @@
-Name: Build DLClient
+name: Build DLClient
 
 on:
   push:
