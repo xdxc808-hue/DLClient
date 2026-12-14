@@ -1,4 +1,4 @@
-name: Build DLMClient
+Name: Build DLClient
 
 on:
   push:
@@ -18,14 +18,13 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v3
-
       - name: Build with Gradle
-        run: ./gradlew build --no-daemon
+        uses: gradle/actions/setup-gradle@v3
+        with:
+          arguments: build --no-daemon
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: DLMClient-FPS-1.21.4
+          name: DLClient-FPS-1.21.4
           path: build/libs/*.jar
