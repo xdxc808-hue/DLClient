@@ -1,4 +1,4 @@
-Name: Build DLMClient
+name: Build DLMClient
 
 on:
   push:
